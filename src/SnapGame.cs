@@ -42,6 +42,9 @@ namespace CardGames
 			if (top != null)
 			{
 				SwinGame.DrawText ("Top Card is " + top.ToString (),
+				SwinGame.DrawCell (SwinGame.BitmapNamed
+
+				("Cards"), top.CardIndex, 521, 153);
 
 Color.RoyalBlue, "GameFont", 0, 20);
 
@@ -61,7 +64,7 @@ myGame.Score(1), Color.RoyalBlue, "GameFont", 0, 40);
 
 			// Draw the back of the cards... to represent the deck
 			SwinGame.DrawCell (SwinGame.BitmapNamed ("Cards"), 52, 160, 50);
-
+			SwinGame.DrawCell (SwinGame.BitmapNamed ("Cards"), 52, 155, 153);
 			//Draw onto the screen
 			SwinGame.RefreshScreen(60);
 		}
